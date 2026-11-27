@@ -1,19 +1,19 @@
 //complete this code
 class Person {
-	constructor(name, number)
+	constructor(name, age)
 	{
-		this.name = name;
-		this.number = number;
+		this._name = name;
+		this._age = age;
 	}
 
 	get name()
 	{
-		console.log(this.name);
+		console.log(this._name);
 	}
 
-	set age(number)
+	set age(age)
 	{
-		this.number = number;
+		this._age = age;
 	}
 }
 
@@ -21,7 +21,7 @@ class Student extends Person
 {
 	study()
 	{
-		console.log(this.name+" is studying");
+		console.log(this._name+" is studying");
 	}
 }
 
@@ -29,7 +29,7 @@ class Teacher extends Person
 {
 	teach()
 	{
-		console.log(this.name+" is teaching");
+		console.log(this._name+" is teaching");
 	}
 }
 
